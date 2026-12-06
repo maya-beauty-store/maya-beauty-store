@@ -1,1 +1,63 @@
-
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f2eb">
+<title>Maya Beauty Store | عطور وتجميل وعناية بالبشرة</title>
+<style>
+:root{--ink:#29251f;--muted:#777168;--gold:#b18a55;--cream:#f7f2eb;--paper:#fffdf9;--line:#e9dfd2;--rose:#ead9d1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.top{background:var(--ink);color:#fff;text-align:center;padding:8px 12px;font-size:13px}.nav{position:sticky;top:0;z-index:5;background:#fffdf9ed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.navin{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-family:Georgia,serif;font-size:27px;letter-spacing:1px;color:var(--gold);font-weight:700}.brand small{display:block;font:11px Tahoma,sans-serif;letter-spacing:2px;color:var(--muted);text-align:center}.links{display:flex;gap:22px;color:#514a41;font-size:14px}.cartbtn,.btn{border:0;background:var(--ink);color:white;border-radius:30px;padding:10px 18px;cursor:pointer}.cartbtn span{background:var(--gold);border-radius:50%;padding:1px 7px;margin-right:5px}.hero{background:linear-gradient(100deg,#f2e8dc,#fbf7f1 55%,#ead9d1);min-height:390px;display:flex;align-items:center}.hero-inner{max-width:1120px;width:100%;margin:auto;padding:55px 24px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}.eyebrow{color:var(--gold);letter-spacing:2px;font-size:12px;font-weight:700}.hero h1{font-family:Georgia,serif;font-size:clamp(35px,5vw,60px);line-height:1.15;margin:12px 0}.hero p{color:#6e655c;max-width:470px}.hero-art{height:275px;border-radius:48% 48% 12px 12px;background:linear-gradient(145deg,#d9c1a1,#f8eee2 55%,#b38c5e);display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 12px #ffffff45}.bottle{width:115px;height:190px;border-radius:24px 24px 15px 15px;background:linear-gradient(90deg,#d6b77f,#fff0cb,#b58c53);box-shadow:0 18px 30px #6b503333;position:relative;border:1px solid #fff8}.bottle:before{content:"";position:absolute;top:-28px;left:38px;width:38px;height:30px;background:#b18a55;border-radius:5px 5px 0 0}.bottle:after{content:"MAYA\\A BEAUTY";white-space:pre;position:absolute;top:75px;left:0;right:0;text-align:center;font:12px Georgia,serif;letter-spacing:1px;color:#70542e}
+.wrap{max-width:1120px;margin:auto;padding:55px 20px}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-family:Georgia,serif;font-size:32px;margin:0}.section-head p{color:var(--muted);margin:5px 0}.categories{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0 30px}.chip{background:white;border:1px solid var(--line);border-radius:30px;padding:8px 18px;cursor:pointer;color:#5f574e}.chip.active,.chip:hover{background:var(--ink);color:white;border-color:var(--ink)}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 12px 28px #5b463015}.product img{width:100%;height:230px;object-fit:cover;background:var(--cream)}.pbody{padding:15px}.tag{font-size:11px;color:var(--gold)}.product h3{font-size:17px;margin:4px 0}.desc{font-size:13px;color:var(--muted);min-height:40px}.price-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.price{font-weight:700;color:#87653b}.add{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:7px 13px;cursor:pointer}.add:hover{background:var(--gold);color:white}.about{background:var(--cream);border-radius:16px;padding:28px;text-align:center}.about p{max-width:680px;margin:8px auto;color:var(--muted)}footer{background:var(--ink);color:#eee5d9;text-align:center;padding:28px 15px}footer .brand{margin-bottom:8px}.modal{display:none;position:fixed;inset:0;background:#0008;z-index:10;align-items:center;justify-content:center;padding:15px}.modal.open{display:flex}.panel{background:white;border-radius:16px;padding:22px;width:min(520px,100%);max-height:85vh;overflow:auto}.panel-head{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:var(--cream);border-radius:50%;width:35px;height:35px;cursor:pointer}.cartline{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:10px 0}.qty button{border:1px solid var(--line);background:white;border-radius:6px;padding:1px 8px;cursor:pointer}.total{font-weight:700;text-align:left;padding:15px 0}.checkout{width:100%;background:#278b57;margin-top:8px}.empty{color:var(--muted);text-align:center;padding:25px}.note{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+@media(max-width:700px){.links{display:none}.hero-inner{grid-template-columns:1fr;text-align:center;padding:42px 20px}.hero p{margin:10px auto}.hero-art{height:220px}.products{grid-template-columns:repeat(2,1fr);gap:12px}.product img{height:170px}.wrap{padding:40px 14px}.brand{font-size:23px}}
+@media(max-width:390px){.products{grid-template-columns:1fr}.product img{height:220px}}
+</style>
+</head>
+<body>
+<div class="top">الجمال يبدأ من التفاصيل · توصيل وطلب عبر واتساب</div>
+<header class="nav"><div class="navin">
+<a class="brand" href="#">MAYA BEAUTY<small>PERFUMES · COSMETICS · SKINCARE</small></a>
+<nav class="links"><a href="#home">الرئيسية</a><a href="#shop">تسوقي الآن</a><a href="#about">من نحن</a></nav>
+<button class="cartbtn" onclick="openCart()">السلة <span id="count">0</span></button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">لمسة من الأناقة كل يوم</div><h1>جمالكِ…<br>بأسلوبكِ الخاص</h1><p>اكتشفي مجموعتنا المختارة من العطور ومستحضرات التجميل ومنتجات العناية بالبشرة.</p><a class="btn" href="#shop">اكتشفي المنتجات</a></div>
+<div class="hero-art" aria-label="Maya Beauty perfume illustration"><div class="bottle"></div></div>
+</div></section>
+<section class="wrap" id="shop"><div class="section-head"><div class="eyebrow">اختيارات MAYA</div><h2>تسوقي حسب الفئة</h2><p>منتجات تضيف لمسة جميلة إلى روتينك</p></div>
+<div class="categories"><button class="chip active" data-filter="all">الكل</button><button class="chip" data-filter="perfume">العطور</button><button class="chip" data-filter="makeup">مواد التجميل</button><button class="chip" data-filter="skincare">العناية بالبشرة</button></div>
+<div class="products" id="products"></div>
+</section>
+<section class="wrap" id="about"><div class="about"><div class="eyebrow">MAYA BEAUTY STORE</div><h2>جمالك يستحق الأفضل</h2><p>متجركِ للعطور ومواد التجميل والعناية بالبشرة. تصفحي المنتجات وأضيفي اختياراتك إلى السلة، ثم أرسلي طلبك مباشرة عبر واتساب.</p></div></section>
+</main>
+<footer><div class="brand">MAYA BEAUTY</div><div>عطور · تجميل · عناية بالبشرة</div><div style="font-size:12px;color:#c9bcae;margin-top:10px">© <span id="year"></span> Maya Beauty Store</div></footer>
+<div class="modal" id="cartModal" onclick="if(event.target===this)closeCart()"><div class="panel">
+<div class="panel-head"><h2>سلة التسوق</h2><button class="close" onclick="closeCart()">✕</button></div>
+<div id="cartItems"></div><div class="total" id="total"></div>
+<button class="btn checkout" onclick="checkout()">إرسال الطلب عبر واتساب</button>
+<div class="note">سيتم فتح واتساب لإرسال تفاصيل طلبك. أكدي السعر والتوفر مع المتجر.</div>
+</div></div>
+<script>
+const products=[
+{id:1,name:"عطر لمسة فاخرة",category:"perfume",label:"عطور",desc:"عطر أنيق للاستخدام اليومي والمناسبات.",price:4500,img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80"},
+{id:2,name:"عطر روز",category:"perfume",label:"عطور",desc:"نفحات ناعمة بطابع زهري أنثوي.",price:5200,img:"https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80"},
+{id:3,name:"أحمر شفاه",category:"makeup",label:"مواد التجميل",desc:"لون جميل لإطلالة متألقة.",price:1800,img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=80"},
+{id:4,name:"مجموعة مكياج",category:"makeup",label:"مواد التجميل",desc:"اختيارات أساسية لإطلالتك اليومية.",price:3900,img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80"},
+{id:5,name:"سيروم العناية",category:"skincare",label:"العناية بالبشرة",desc:"أضيفيه إلى روتين العناية بالبشرة.",price:2800,img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+{id:6,name:"كريم ترطيب",category:"skincare",label:"العناية بالبشرة",desc:"خطوة يومية لبشرة ناعمة.",price:2400,img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"}
+];
+// استبدلي الأسعار والصور والمنتجات التجريبية بمعلومات متجرك الحقيقية قبل البيع.
+let cart=[];
+const money=n=>new Intl.NumberFormat("fr-DZ").format(n)+" دج";
+function renderProducts(filter="all"){document.getElementById("products").innerHTML=products.filter(p=>filter==="all"||p.category===filter).map(p=>`<article class="product"><img src="${p.img}" alt="${p.name}" onerror="this.style.display='none'"><div class="pbody"><div class="tag">${p.label}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price-row"><span class="price">${money(p.price)}</span><button class="add" onclick="addToCart(${p.id})">أضيفي للسلة +</button></div></div></article>`).join("")}
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProducts(b.dataset.filter)}));
+function addToCart(id){let item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});updateCart();openCart()}
+function updateCart(){document.getElementById("count").textContent=cart.reduce((s,x)=>s+x.qty,0);let box=document.getElementById("cartItems");if(!cart.length){box.innerHTML='<div class="empty">سلتك فارغة حالياً</div>';document.getElementById("total").textContent="";return}box.innerHTML=cart.map(x=>{let p=products.find(y=>y.id===x.id);return `<div class="cartline"><div><b>${p.name}</b><br><small>${money(p.price)} × ${x.qty}</small></div><div class="qty"><button onclick="changeQty(${x.id},-1)">−</button> ${x.qty} <button onclick="changeQty(${x.id},1)">+</button></div></div>`}).join("");document.getElementById("total").textContent="المجموع: "+money(cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0))}
+function changeQty(id,n){let x=cart.find(y=>y.id===id);if(x){x.qty+=n;if(x.qty<=0)cart=cart.filter(y=>y.id!==id)}updateCart()}
+function openCart(){document.getElementById("cartModal").classList.add("open");updateCart()}function closeCart(){document.getElementById("cartModal").classList.remove("open")}
+function checkout(){if(!cart.length){alert("السلة فارغة");return}let phone=prompt("أدخلي رقم واتساب المتجر مع رمز الدولة، مثال الجزائر: 213XXXXXXXXX");if(!phone)return;phone=phone.replace(/\D/g,"");if(phone.length<10){alert("يرجى إدخال رقم واتساب صحيح مع رمز الدولة");return}let lines=cart.map(x=>{let p=products.find(y=>y.id===x.id);return `• ${p.name} × ${x.qty} = ${money(p.price*x.qty)}`}).join("%0A");let total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);let msg=encodeURIComponent("السلام عليكم، أريد طلب المنتجات التالية:\n"+cart.map(x=>{let p=products.find(y=>y.id===x.id);return `- ${p.name} × ${x.qty} = ${money(p.price*x.qty)}`}).join("\n")+"\nالمجموع: "+money(total));window.open("https://wa.me/"+phone+"?text="+msg,"_blank")}
+document.getElementById("year").textContent=new Date().getFullYear();renderProducts();updateCart();
+</script>
+</body></html>
